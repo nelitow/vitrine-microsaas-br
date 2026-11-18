@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1794866955329,
+ "fetchedAt": 1795011527386,
  "posts": {
   "m-fiz-um-app-que-coloca-legenda-ao-vivo-em": {
    "id": "m-fiz-um-app-que-coloca-legenda-ao-vivo-em",
@@ -814,6 +814,21 @@
    "selftext": "O +Real MEI é um app web para o MEI organizar o financeiro sem planilha: receitas e despesas com o saldo do mês, lembrete do DAS, acompanhamento do limite anual, orçamentos com Pix por cliente, relatório mensal e resumo pronto para a DASN, além de um assistente que tira dúvidas de MEI. Feito em Flutter Web com Supabase, por assinatura com 7 dias grátis.\n\nhttps://mei.maisreal.app",
    "removed": false,
    "name": "+Real MEI"
+  },
+  "m-lancei-101-saas-funcionais-usando-3-base": {
+   "id": "m-lancei-101-saas-funcionais-usando-3-base",
+   "title": "Lancei 101 SaaS funcionais usando 3 bases de backend",
+   "author": "IngenuityPrevious221",
+   "created_utc": 1795014000,
+   "score": 0,
+   "num_comments": 19,
+   "flair": null,
+   "url": "https://tria.page",
+   "is_self": false,
+   "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=Lancei%20101%20SaaS%20funcionais%20usando%203%20bases%20de%20backend",
+   "selftext": "Tria: 101 mini-SaaS gratuitos pra pequenas e médias empresas brasileiras.\n\nCada nicho tem landing page com subdomínio temático + nome da empresa no path. O signup é em https://app.tria.page\n\nTodos os nichos: https://tria.page\n\nBackend 1: Agendamento (50 nichos) — academia, barbearia, clínica estética, pilates, psicólogo, pet shop, salão de beleza, yoga...\n\nBackend 2: Pedidos e cardápio (23 nichos) — açaí, cafeteria, confeitaria, hamburgueria, padaria, pizzaria, marmitas...\n\nBackend 3: Serviços em domicílio (28 nichos) — chaveiro, diarista, eletricista, encanador, entrega de gás, mecânica, mudanças...\n\nEstratégia: lançar uma rede ampla de SEO e GEO e ver se algo vinga. Caso vingue, evoluir a oferta do produto.\n\nInfra full Cloudflare (Workers, D1, R2, Email), feito com Claude Code e harness próprio.",
+   "removed": false,
+   "name": "Tria"
   }
  }
 }

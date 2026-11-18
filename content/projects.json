@@ -40,5 +40,6 @@
   "argosleiloes.com.br": { "tagline": "Plataforma gratuita que guia quem quer comprar o primeiro imóvel em leilão", "categories": ["Imobiliário", "IA"] },
   "builder.flowbase.tech": { "tagline": "Monte a configuração de agentes de IA em uma interface visual e exporte em JSON ou Markdown", "categories": ["IA", "Dev tools"] },
   "userevelou.com": { "tagline": "Plataforma brasileira para fotógrafos entregarem as fotos aos clientes", "categories": ["Fotografia"] },
-  "mei.maisreal.app": { "tagline": "Financeiro do MEI sem planilha, com DAS, limite anual e DASN", "categories": ["Finanças"] }
+  "mei.maisreal.app": { "tagline": "Financeiro do MEI sem planilha, com DAS, limite anual e DASN", "categories": ["Finanças"] },
+  "tria.page": { "tagline": "101 mini-SaaS gratuitos para PMEs: agendamento, pedidos e serviços em domicílio", "categories": ["Produtividade", "Vendas e CRM"] }
 }
