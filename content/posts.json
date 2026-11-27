@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1795809308712,
+ "fetchedAt": 1795811153202,
  "posts": {
   "m-fiz-um-app-que-coloca-legenda-ao-vivo-em": {
    "id": "m-fiz-um-app-que-coloca-legenda-ao-vivo-em",
@@ -428,20 +428,6 @@
    "selftext": "",
    "removed": false,
    "name": "NotchNook"
-  },
-  "m-4-mes-de-saas-solo": {
-   "id": "m-4-mes-de-saas-solo",
-   "title": "4º Mes de Saas Solo",
-   "author": "Maleficent-Trade-176",
-   "created_utc": 1794322800,
-   "score": 88,
-   "num_comments": 15,
-   "flair": null,
-   "url": "https://www.reddit.com/r/MicroSaaSBR/search/?restrict_sr=1&q=4%C2%BA%20Mes%20de%20Saas%20Solo",
-   "is_self": true,
-   "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=4%C2%BA%20Mes%20de%20Saas%20Solo",
-   "selftext": "",
-   "removed": false
   },
   "m-criei-um-sistema-para-amigos-pro-ximos-u": {
    "id": "m-criei-um-sistema-para-amigos-pro-ximos-u",
@@ -1418,34 +1404,6 @@
    "selftext": "O ONPOSTT é um projeto que desenvolvo há anos, com muito estudo, dedicação e trabalho. Recentemente, precisei contar com o apoio da IA para preparar o projeto e colocá-lo oficialmente online. Ainda assim, revisei cuidadosamente cada linha do código e acompanhei todo o processo de desenvolvimento.\nTenho confiança no trabalho realizado e na arquitetura do projeto.\nO ONPOSTT é uma rede social descentralizada, na qual qualquer pessoa pode criar seu próprio relay e conectá-lo diretamente ao cliente, sem depender de um servidor central ou de uma única empresa controlando a rede.\nA proposta é dar mais liberdade, autonomia e controle aos usuários sobre seus próprios dados e conexões.\nAcesse nosso site, conheça o projeto e entenda melhor como funciona.",
    "removed": false
   },
-  "m-ngm-sabe-vender": {
-   "id": "m-ngm-sabe-vender",
-   "title": "ngm sabe vender",
-   "author": "DecadeJourneyLoL",
-   "created_utc": 1794495600,
-   "score": 152,
-   "num_comments": 20,
-   "flair": null,
-   "url": "https://www.reddit.com/r/MicroSaaSBR/search/?restrict_sr=1&q=ngm%20sabe%20vender",
-   "is_self": true,
-   "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=ngm%20sabe%20vender",
-   "selftext": "todo dia a mesma coisa, então resolvi ajudar. pessoal fica comentando SEO, orgânico, ads, mas isso ou vai levar ANOS pra escalar ou muito $$$. disclaimer: fiz minha carreira toda em vendas e a maior parte dela com outbound/cold outreach (8 anos). vou ser enviesado (eu faço isso em uma escala maior para os clientes da minha agência), mas eu faria o seguinte:\nAbra o LinkedIn e ache 10 a 15 empresas que você gostaria mto de ter como cliente. Seja realista, não escolha nada acima de 50 funcionários. Seu software é merda e ngm te conhece.\nEscolha empresas em que você sabe que vai conseguir agregar algo.\nSe seu produto atende o mercado local, abra o google maps (sim, google maps) escolha 20~30 empresas e faça a mesma coisa.\npegue o domínio/site dessas 15 empresas e coloque em uma planilha do Google.\nPeça para o Claude ou GPT encontrar pelo menos 3 decisores dentro dessas empresas. Se ele não conseguir, abra o linkedin vc mesmo e procura. No negócio local só vai ter 1: o dono, encontre qualquer email disponível no site do negócio ou em redes sociais.\nEscolha 1 C-level (CEO,CMO,CTO), 1 diretor e 1 gerente (idealmente).\nTU VAI CRIAR 3 colunas nessa planilha: Touchpoint (TP) 1; TP 2 e TP3\nCada TP vai ser uma atividade que vc vai fazer\nTP 1 no dia 0; TP 2 no dia 3 e TP 3 no dia 5\nSe tu pegou as empresas do linkedin: essas atividades serão email + msg do linkedin. Pra encontrar email pode usar qualquer site de enriquecimento de email. Não vou citar aqui, joga no google, tem literalmente infinitas opções\nSe tu pegou do google maps: essas atividades serão cold calls (mais dificeis)+ email que tu pegou do site\nNesses 3 e-mails, seja bobo e honesto, não tente ser esperto. O primeiro email pode ser algo como:\nPro negócio do linkedin: Fulano, notei que vocês têm mais de 10 vagas abertas. Ajudamos empresas de tecnologia a reduzir o turnover de novos funcionários de 30% para 10% ou menos. Geralmente uma má contratação custa certa de R$ YYY por funcionário, isso significaria uma economia de XXX por ano. Vale uma conversa?”\nPro negócio local: \"Vi que o perfil do XYZ no Google não tem fotos recentes nem horário de funcionamento em feriados, geralmente isso atrapalha ser encontrado por clientes. Resolvi esse problema em uma tarde para um cliente. Posso compartilhar como?\nNa cold call a lógica é parecida, porém obviamente precisa parecer uma conversa real e vc precisa soar confiante\nToda semana, repita os passos 1 a 15.\nFaça isso por 2 meses. Se não entrar receita, pare tudo e repense seu negócio do zero.\nÉ isso.",
-   "removed": false
-  },
-  "m-fiz-um-vi-deo-pro-meu-novo-app-usando-o-": {
-   "id": "m-fiz-um-vi-deo-pro-meu-novo-app-usando-o-",
-   "title": "Fiz um vídeo pro meu novo app usando o Fable 5.2 Low, esse foi o resultado",
-   "author": "legostr",
-   "created_utc": 1794409200,
-   "score": 97,
-   "num_comments": 22,
-   "flair": null,
-   "url": "https://www.reddit.com/r/MicroSaaSBR/search/?restrict_sr=1&q=Fiz%20um%20v%C3%ADdeo%20pro%20meu%20novo%20app%20usando%20o%20Fable%205.2%20Low%2C%20esse%20foi%20o%20resultado",
-   "is_self": true,
-   "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=Fiz%20um%20v%C3%ADdeo%20pro%20meu%20novo%20app%20usando%20o%20Fable%205.2%20Low%2C%20esse%20foi%20o%20resultado",
-   "selftext": "",
-   "removed": false
-  },
   "m-app-pra-macos-feito-do-zero-acabei-de-te": {
    "id": "m-app-pra-macos-feito-do-zero-acabei-de-te",
    "title": "App pra macOS feito do zero, acabei de ter a primeira venda",
@@ -1878,6 +1836,48 @@
    "is_self": true,
    "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=Fugimos%20dos%20micro-SaaS%20%22wrapper%20de%20GPT%22%20e%20constru%C3%ADmos%20um%20CRM%20%2B%20ERP%20completo%20pro%20mercado%20brasileiro.%20O%20sistema%20j%C3%A1%20est%C3%A1%20pronto%20%E2%80%94%20como%20voc%C3%AAs%20estruturam%20a%20entrada%20de%20parceiros%2Fs%C3%B3cios%20pra%20escalar%20uma%20vertical%3F",
    "selftext": "Construímos uma plataforma completa unindo CRM comercial, ERP financeiro/fiscal (já preparado para o fluxo da Reforma Tributária) e operação de atendimento via WhatsApp, com arquitetura multi-tenant e o CRM já rodando em produção. Agora queremos dar tração dedicada para a vertical de CRM e estamos buscando parceiros técnicos / potenciais sócios de engenharia e produto para assumir e escalar essa frente. Como vocês estruturaram a entrada de parceiros técnicos ou sócios quando o produto principal já estava construído?",
+   "removed": false
+  },
+  "1xuquq6": {
+   "id": "1xuquq6",
+   "title": "ngm sabe vender",
+   "author": "DecadeJourneyLoL",
+   "created_utc": 1794495600,
+   "score": 180,
+   "num_comments": 20,
+   "flair": null,
+   "url": "https://www.reddit.com/r/MicroSaaSBR/comments/1xuquq6/ngm_sabe_vender/",
+   "is_self": true,
+   "permalink": "/r/MicroSaaSBR/comments/1xuquq6/ngm_sabe_vender/",
+   "selftext": "todo dia a mesma coisa, então resolvi ajudar. pessoal fica comentando SEO, orgânico, ads, mas isso ou vai levar ANOS pra escalar ou muito $$$. disclaimer: fiz minha carreira toda em vendas e a maior parte dela com outbound/cold outreach (8 anos). vou ser enviesado (eu faço isso em uma escala maior para os clientes da minha agência), mas eu faria o seguinte:\n\n- Abra o LinkedIn e ache 10 a 15 empresas que você gostaria mto de ter como cliente. Seja realista, não escolha nada acima de 50 funcionários. Seu software é merda e ngm te conhece. \n- Escolha empresas em que você sabe que vai conseguir agregar algo.\n- Se seu produto atende o mercado local, abra o google maps (sim, google maps) escolha 20~30 empresas e faça a mesma coisa. \n- pegue o domínio/site dessas 15 empresas e coloque em uma planilha do Google. \n- Peça para o Claude ou GPT encontrar pelo menos 3 decisores dentro dessas empresas. Se ele não conseguir, abra o linkedin vc mesmo e procura. No negócio local só vai ter 1: o dono, encontre qualquer email disponível no site do negócio ou em redes sociais.\n- Escolha 1 C-level (CEO,CMO,CTO), 1 diretor e 1 gerente (idealmente).\n- TU VAI CRIAR 3 colunas nessa planilha: Touchpoint (TP) 1; TP 2 e TP3\n- Cada TP vai ser uma atividade que vc vai fazer\n- TP 1 no dia 0; TP 2 no dia 3 e TP 3 no dia 5\n- Se tu pegou as empresas do linkedin: essas atividades serão email + msg do linkedin. Pra encontrar email pode usar qualquer site de enriquecimento de email. Não vou citar aqui, joga no google, tem literalmente infinitas opções\n- Se tu pegou do google maps: essas atividades serão cold calls (mais dificeis)+ email que tu pegou do site\n- Nesses 3 e-mails, seja bobo e honesto, não tente ser esperto. O primeiro email pode ser algo como: \n- Pro negócio do linkedin: Fulano, notei que vocês têm mais de 10 vagas abertas. Ajudamos empresas de tecnologia a reduzir o turnover de novos funcionários de 30% para 10% ou menos. Geralmente uma má contratação custa certa de R$ YYY por funcionário, isso significaria uma economia de XXX por ano. Vale uma conversa?”\n- Pro negócio local: \"Vi que o perfil do XYZ no Google não tem fotos recentes nem horário de funcionamento em feriados, geralmente isso atrapalha ser encontrado por clientes. Resolvi esse problema em uma tarde para um cliente. Posso compartilhar como?\n- Na cold call a lógica é parecida, porém obviamente precisa parecer uma conversa real e vc precisa soar confiante\n- Toda semana, repita os passos 1 a 15. \n- Faça isso por 2 meses. Se não entrar receita, pare tudo e repense seu negócio do zero.\n\nÉ isso.",
+   "removed": false
+  },
+  "1xts527": {
+   "id": "1xts527",
+   "title": "Fiz um vídeo pro meu novo app usando o Fable 5.2 Low, esse foi o resultado",
+   "author": "legostr",
+   "created_utc": 1794409200,
+   "score": 101,
+   "num_comments": 22,
+   "flair": null,
+   "url": "https://www.reddit.com/r/MicroSaaSBR/comments/1xts527/fiz_um_v%C3%ADdeo_pro_meu_novo_app_usando_o_fable_52/",
+   "is_self": true,
+   "permalink": "/r/MicroSaaSBR/comments/1xts527/fiz_um_v%C3%ADdeo_pro_meu_novo_app_usando_o_fable_52/",
+   "selftext": "Acho que pra apenas um prompt basicamente ficou bom né? Só precisei enviar algumas referências do que eu precisava e ele gerou esse resultado.",
+   "removed": false
+  },
+  "1xsmyn1": {
+   "id": "1xsmyn1",
+   "title": "4º Mes de Saas Solo",
+   "author": "Maleficent-Trade-176",
+   "created_utc": 1794322800,
+   "score": 89,
+   "num_comments": 17,
+   "flair": null,
+   "url": "https://www.reddit.com/r/MicroSaaSBR/comments/1xsmyn1/4%C2%BA_mes_de_saas_solo/",
+   "is_self": true,
+   "permalink": "/r/MicroSaaSBR/comments/1xsmyn1/4%C2%BA_mes_de_saas_solo/",
+   "selftext": "Indo para o 4º Mes do meu Saas desde começou a tracionar, SEO como ja disse em outros posts foi o grande ponto de virada, de lá pra cá foram centenas de iterações pra chegar no meu produto atual, todo dia eu entro no clarity para ver como os usuarios estão usando, faço iteração entre search console/clarity/brevo/n8n e banco de dados para conseguir azeitar os fluxos dos processos internos. e transformar o checkout no processo mais liso possível.\n\nTenho um produto b2c e o faturamento esta 90% vindo do google organico.\n\nMeu conselho é que , é possível sim vazer dar certo, estou caminhando para isso, mas vcs tem que estar com a disposição de fazer direito, ao todo tem mais de 1 ano de desenho entre o discovery e o estagio atual, com desenvolvimento de refinação todo dia.",
    "removed": false
   }
  }
