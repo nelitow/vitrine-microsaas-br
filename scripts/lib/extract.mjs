@@ -6,7 +6,7 @@ const IGNORED_HOSTS = [
   'reddit.com', 'redd.it', 'imgur.com', 'youtube.com', 'youtu.be', 'twitter.com', 'x.com',
   'instagram.com', 'linkedin.com', 'facebook.com', 'wa.me', 'whatsapp.com', 't.me', 'discord.gg',
   'discord.com', 'tiktok.com', 'forms.gle', 'docs.google.com', 'drive.google.com', 'bit.ly',
-  'giphy.com', 'loom.com', 'calendly.com',
+  'giphy.com', 'loom.com', 'calendly.com', 'trustmrr.com',
 ];
 
 // Hosts where many unrelated products live, so the path identifies the project.
