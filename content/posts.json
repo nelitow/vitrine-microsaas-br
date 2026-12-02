@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796045190657,
+ "fetchedAt": 1796171546000,
  "posts": {
   "m-finalmente-meu-saas-comec-ou-a-dar-dinhe": {
    "id": "m-finalmente-meu-saas-comec-ou-a-dar-dinhe",
@@ -2515,6 +2515,21 @@
    "selftext": "Oi, pessoal! Sou Ane, criadora da Arylum e profissional de FP&A.\n\nDepois de receber dicas de vocês sobre como conseguir os primeiros usuários, quis compartilhar um pouco mais sobre o produto que estou desenvolvendo e a ideia por trás dele.\n\nQuando pensamos em aplicativos de finanças, é comum encontrar ferramentas que ajudam a registrar gastos e acompanhar o que já aconteceu. Isso é importante, mas eu queria trazer uma visão que também ajudasse a responder: e daqui para frente?\n\nPor exemplo: se eu assumir uma nova parcela hoje, como ela pode afetar meu orçamento nos próximos meses? Se minha receita mudar, quais despesas preciso rever? Estou gastando mais ou menos do que planejei?\n\nNo meu trabalho com FP&A, planejamento e análise financeira, essas perguntas orientam as decisões: projetamos receitas e despesas, comparamos o previsto com o realizado e ajustamos a rota quando necessário.\n\nEntão pensei: por que não trazer essa forma de pensar para a vida pessoal, em uma linguagem simples?\n\nFoi dessa ideia que nasceu o Arylum Start. O aplicativo foi pensado para ajudar você a planejar suas finanças ao longo do ano, acompanhar seus resultados e entender como suas decisões impactam o orçamento.\n\nOutro ponto importante para mim é que a pessoa não precisa ser especialista em finanças para usar a ferramenta. Muitos termos e informações podem parecer complicados para quem está começando. Minha proposta é simplificar essa experiência e ajudar o usuário a aprender, na prática, enquanto planeja e acompanha seus números.\n\nO Arylum Start é o primeiro produto da Arylum. Ele funciona pelo navegador, no computador, tablet e celular, e oferece teste gratuito.\n\nE essa é só a primeira etapa da nossa visão: no futuro, queremos levar essa mesma forma de pensar para soluções voltadas também a empreendedores e empresas.\n\nComo uma visão dos próximos meses poderia ajudar você a tomar decisões financeiras com mais clareza hoje?\n\nSe você ficou curioso para conhecer o Arylum Start e experimentar essa forma de planejar suas finanças, acesse: https://arylum.com\n\nSe testar, vou gostar de saber como foi sua experiência!",
    "removed": false,
    "name": "Arylum Start"
+  },
+  "m-corretor-conectado-elofase": {
+   "id": "m-corretor-conectado-elofase",
+   "title": "Corretor Conectado, o mini CRM do corretor de imóveis",
+   "author": "Soggy-Nose-9527",
+   "created_utc": 1796085000,
+   "score": 0,
+   "num_comments": 0,
+   "flair": null,
+   "url": "https://corretor.elofase.com/",
+   "is_self": false,
+   "permalink": "/r/MicroSaaSBR/search/?restrict_sr=1&q=Corretor%20Conectado",
+   "selftext": "Para a vitrine: Corretor Conectado, da Elofase. É o nosso mini CRM para o corretor que atende pelo WhatsApp e cuida da própria carteira. Ele cruza o pedido do cliente com os imóveis cadastrados e mostra quais retornos e visitas estão marcados para o dia. Funciona no navegador, com pagamento único por acesso individual. A página tem uma demo de 28 segundos: https://corretor.elofase.com/",
+   "removed": false,
+   "name": "Corretor Conectado"
   }
  }
 }

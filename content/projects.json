@@ -73,5 +73,6 @@
   "play.google.com/com.revisacar.app": { "tagline": "Manutenção preventiva do veículo com quilometragem automática por GPS", "categories": ["Automotivo"] },
   "play.google.com/com.donwaztok.pocketflow": { "tagline": "Controle financeiro pessoal para Android", "categories": ["Finanças"] },
   "urninha.com": { "tagline": "Vote nas propostas sem saber de quem são e descubra o candidato que combina com você", "categories": ["Utilidades"] },
-  "arylum.com": { "tagline": "Planejamento financeiro pessoal com a lógica de FP&A: previsto vs. realizado", "categories": ["Finanças"] }
+  "arylum.com": { "tagline": "Planejamento financeiro pessoal com a lógica de FP&A: previsto vs. realizado", "categories": ["Finanças"] },
+  "corretor.elofase.com": { "tagline": "Mini CRM do corretor de imóveis que atende pelo WhatsApp", "categories": ["Imobiliário", "Vendas e CRM"] }
 }
