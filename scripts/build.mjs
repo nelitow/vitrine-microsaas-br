@@ -53,6 +53,7 @@ for (const p of projects) {
   const o = overrides[p.key] ?? {};
   p.tagline = o.tagline ?? p.pitch;
   if (o.categories) p.categories = o.categories;
+  if (STAGES.includes(o.stage)) p.stage = o.stage;
 }
 const tally = (list) => [...list.reduce((m, v) => m.set(v, (m.get(v) ?? 0) + 1), new Map())].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR'));
 const stageCounts = STAGES.map((s) => [s, projects.filter((p) => p.stage === s).length]).filter(([, n]) => n);

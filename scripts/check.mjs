@@ -39,7 +39,9 @@ async function checkSite(url) {
 async function checkRepo(repo, prev) {
   const headers = { 'User-Agent': UA, Accept: 'application/vnd.github+json' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const res = await fetch(`https://api.github.com/repos/${repo}`, { headers, signal: AbortSignal.timeout(20000) });
+  const res = await fetch(`https://api.github.com/repos/${repo}`, { headers, signal: AbortSignal.timeout(20000) })
+    .catch(() => null);
+  if (!res) return prev ?? null; // network error: keep what we had
   if (res.status === 404) return { name: repo, gone: true, goneSince: prev?.goneSince ?? now, at: now };
   if (!res.ok) return prev ?? null; // rate limited etc.: keep what we had
   const r = await res.json();
