@@ -1,5 +1,5 @@
 {
-  "_doc": "Hand-written overrides per project key: tagline (one-liner shown in the list), categories (replace the auto-detected ones) and stage (replaces the detected one when the regex gets it wrong).",
+  "_doc": "Hand-written overrides per project key: tagline (one-liner shown in the list), categories (replace the auto-detected ones) stage (replaces the detected one when the regex gets it wrong) and revenue (same; null hides it).",
   "boora.space": { "tagline": "Mapa de rolês: crie um evento no mapa e veja quem topa ir", "categories": ["Social"] },
   "usesecuro.com": { "tagline": "Finanças pessoais open source, self-hosted, com Open Finance", "categories": ["Finanças", "Open source"] },
   "vaicair.app": { "tagline": "Chances de rebaixamento e título no Brasileirão, rodada a rodada", "categories": ["Esportes"] },
@@ -92,5 +92,11 @@
   "sparkitlabs.com.br": { "tagline": "SimpliFi: financeiro para pequenas empresas, com equipe opcional para a rotina", "categories": ["Finanças"] },
   "fluxproject.lovable.app": { "tagline": "Atendimento e agendamento por IA no WhatsApp, com painel de clientes", "categories": ["IA", "Vendas e CRM"] },
   "rhflex.com.br": { "tagline": "Controle de ponto pelo celular (Portaria 671); o criador está vendendo", "categories": ["RH"], "stage": "MVP / Beta" },
-  "corretor.elofase.com": { "tagline": "Mini CRM do corretor de imóveis que atende pelo WhatsApp", "categories": ["Imobiliário", "Vendas e CRM"] }
+  "corretor.elofase.com": { "tagline": "Mini CRM do corretor de imóveis que atende pelo WhatsApp", "categories": ["Imobiliário", "Vendas e CRM"] },
+  "dalius.com.br": { "tagline": "Estudos gamificados com XP, ferramentas de PDF e comunidade", "categories": ["Educação", "Produtividade"], "stage": "Lançado", "revenue": null },
+  "grupowking.com.br": { "tagline": "Diagnóstico de como ChatGPT, Gemini e Google recomendam sua empresa", "categories": ["Marketing", "IA"], "stage": "Lançado", "revenue": null },
+  "evocal.app": { "tagline": "Dubla vídeos na sua própria voz em mais de 25 idiomas", "categories": ["IA"] },
+  "orcaja-bl5.pages.dev": { "tagline": "Orçamento em PDF pelo WhatsApp para profissionais autônomos, offline", "categories": ["Produtividade", "Finanças"] },
+  "rommie.app": { "tagline": "Divide as contas do grupo e acerta via Pix", "categories": ["Finanças"] },
+  "voosepassagens.com": { "tagline": "Alertas de promoções de passagens e milhas saindo da sua cidade", "categories": ["Utilidades"] }
 }
