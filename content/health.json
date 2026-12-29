@@ -5390,5 +5390,37 @@
     "ms": 5056
    }
   ]
+ },
+ "lainbit.com": {
+  "checks": [
+   {
+    "at": 1798561054,
+    "ok": true,
+    "kind": "ok",
+    "status": 200,
+    "ms": 1405
+   }
+  ],
+  "lastModified": 1798561055,
+  "repo": {
+   "name": "lainbit/lainbit",
+   "gone": false,
+   "archived": false,
+   "stars": 7,
+   "pushedAt": 1798191409,
+   "at": 1798561054
+  }
+ },
+ "jazerei.com": {
+  "checks": [
+   {
+    "at": 1798561054,
+    "ok": true,
+    "kind": "ok",
+    "status": 200,
+    "ms": 1318
+   }
+  ],
+  "lastModified": 1798549924
  }
 }

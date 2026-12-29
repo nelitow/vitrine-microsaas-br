@@ -113,5 +113,7 @@
   "okhub360.com": { "tagline": "Ordem de serviço, caixa, estoque e nota fiscal para lojas e assistências", "categories": ["Produtividade", "Finanças"] },
   "mensagemespecial.com": { "tagline": "Surpresas digitais com fotos, carta, música e quiz; o criador está vendendo", "categories": ["Utilidades"], "revenue": "R$ 608,90 no total" },
   "outfor5-preview.pages.dev": { "tagline": "Monta roteiros de passeio que cabem no orçamento do grupo", "categories": ["Utilidades"] },
-  "iccapp.org": { "tagline": "Baixa e organiza posts do Instagram, TikTok e YouTube no Windows", "categories": ["Utilidades"], "revenue": null }
+  "iccapp.org": { "tagline": "Baixa e organiza posts do Instagram, TikTok e YouTube no Windows", "categories": ["Utilidades"], "revenue": null },
+  "lainbit.com": { "tagline": "Estudo para Enem, Fuvest e Unicamp com 2.500 questões, grátis e sem login", "categories": ["Educação", "Open source"] },
+  "jazerei.com": { "tagline": "Rede social brasileira para avaliar jogos, tipo um Letterboxd de games", "categories": ["Social", "Jogos"] }
 }

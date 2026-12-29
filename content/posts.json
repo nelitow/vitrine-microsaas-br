@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798560669701,
+ "fetchedAt": 1798561053964,
  "posts": {
   "m-finalmente-meu-saas-comec-ou-a-dar-dinhe": {
    "id": "m-finalmente-meu-saas-comec-ou-a-dar-dinhe",
@@ -3959,6 +3959,36 @@
    "selftext": "Pessoal, há mais de um ano comecei a desenvolver o iCC para uso próprio. Eu usava o 4K Stogram para o Instagram e o 4K Tokkit para o TikTok. Quando o Stogram parou de funcionar, fui atrás de alternativas. Testei o WFDownloader, o yt-dlp, o JDownloader 2 e várias extensões.\n\nO que eu queria era poder voltar a um perfil meses depois, baixar só o que faltava e encontrar uma foto ou um vídeo sem ter que vasculhar as pastas do Windows.\n\nHoje o iCC funciona com um aplicativo para Windows e uma extensão do navegador. Dá para salvar uma publicação avulsa, escolher uma data de início ou acompanhar só as novidades de um perfil ou canal. O histórico ajuda a evitar downloads repetidos e a galeria funciona offline.\n\nUm exemplo de uso é manter uma cópia das publicações do próprio negócio. Se você já guardou tudo até novembro, pode começar em dezembro. Na próxima atualização, é só selecionar os perfis e clicar em Atualizar.\n\nA decisão de cobrar por assinatura veio da manutenção. No TikTok, por exemplo, ao passar rápido de um vídeo para outro, o player podia trocar antes de a descrição mostrar o novo autor. O botão da extensão acabava juntando o ID de um vídeo com o autor de outro. Tive que mudar a forma de conferir esses dados e criar testes para reproduzir a troca fora de ordem. Para quem usa, continua sendo o mesmo botão.\n\nEsse tipo de trabalho se repete conforme as três plataformas mudam. Por isso, optei por cobrar R$ 35 por mês, com sete dias de teste gratuito. Sou o desenvolvedor do iCC e o site é https://iccapp.org\n\nQueria ouvir quem já passou por essa decisão no próprio MicroSaaS. Para um produto que roda no computador do cliente e depende de integrações que mudam com frequência, vocês escolheram assinatura ou licença com atualizações pagas? O que pesou mais na decisão?",
    "removed": false,
    "name": "iCC"
+  },
+  "1ym586g": {
+   "id": "1ym586g",
+   "title": "Um app tipo Notion pra estudar pro Enem, com 2.5k questões, gratuito e open source",
+   "author": "Puzzleheaded_Lead205",
+   "created_utc": 1797433200,
+   "score": 77,
+   "num_comments": 13,
+   "flair": null,
+   "url": "https://www.reddit.com/r/MicroSaaSBR/comments/1ym586g/um_app_tipo_notion_pra_estudar_pro_enem_com_25k/",
+   "is_self": true,
+   "permalink": "/r/MicroSaaSBR/comments/1ym586g/um_app_tipo_notion_pra_estudar_pro_enem_com_25k/",
+   "selftext": "Olá, pessoal!\n\nEstou montando um app (https://lainbit.com) de estudos para vestibulares pensado para quem não tem grana para cursinho.\n\nBasicamente, você consegue informar quanto tempo tem disponível por dia, e o app separa automaticamente o que você precisa estudar naquele dia e ao longo da semana.\n\nAo todo, são 2.500 questões do ENEM, da Fuvest e da Unicamp, com gabaritos oficiais e revisões espaçadas geradas automaticamente com base nas questões que você errou.\n\nDá para fazer provas antigas com tempo cronometrado e correção, ver sua nota pela TRI e compará-la com as notas de corte do Sisu de cada curso, já considerando os pesos.\n\nAs aulas são do YouTube, e você pode escolher o professor de sua preferência em cada matéria.\n\nTambém tem um diário e páginas de anotações livres, no estilo Notion, onde dá até para executar código de programação.\n\nÉ de graça, não precisa de login e tudo fica salvo no seu navegador. Não pretendo cobrar pelo conteúdo.\n\nÉ de código aberto também: https://github.com/lainbit/lainbit\n\nEstou tentando aprender como divulgar esse app.\n\nSe possível, gostaria de feedbacks, obrigado :D",
+   "removed": false,
+   "name": "Lainbit"
+  },
+  "1ys7b6c": {
+   "id": "1ys7b6c",
+   "title": "Há 8 meses atrás eu postei aqui com 100 usuários. Hoje são 6 mil.",
+   "author": "GuuzR",
+   "created_utc": 1798038000,
+   "score": 46,
+   "num_comments": 10,
+   "flair": null,
+   "url": "https://www.reddit.com/r/MicroSaaSBR/comments/1ys7b6c/h%C3%A1_8_meses_atr%C3%A1s_eu_postei_aqui_com_100_usu%C3%A1rios/",
+   "is_self": true,
+   "permalink": "/r/MicroSaaSBR/comments/1ys7b6c/h%C3%A1_8_meses_atr%C3%A1s_eu_postei_aqui_com_100_usu%C3%A1rios/",
+   "selftext": "Fala, pessoal, tudo bem? Me chamo Guilherme. Há uns 8 meses eu fiz um post aqui lançando o beta da Já Zerei, uma rede social brasileira de avaliação de jogos, tipo um Letterboxd só que pra games.\n\nNa época, a gente tinha cerca de 100 usuários. No final do post eu perguntei o que tinha funcionado pra quem já lançou algo nesse nicho sem grana.\n\nEspecificamente hoje, chegamos a 6 mil usuários, e eu decidi responder a minha própria pergunta que eu fiz na época.\n\nDando uma resumida no que aconteceu de lá pra cá, o beta parou em 195 usuários. Eu tinha me demitido do meu estágio, morava sozinho, nem sabia se ia conseguir pagar as contas do mês seguinte. Em maio tive que dar uma pausa, ou infelizmente eu viraria um doidinho do centro kkkkkkk. Voltei a morar com meus pais, fui atrás de uma renda, e o projeto ficou esquecido.\n\nEm outubro desse ano eu tava em call com uns amigos quando eles começaram a zoar que esse projeto não tinha rendido, que eu tinha givado. Nunca fui muito de ligar pra essas brincadeiras, mas naquele dia fiquei tão sentido que prometi pra mim mesmo que ia voltar. Dessa vez voltei sozinho, já que no beta eu ainda tinha um amigo me ajudando no backend.\n\nNo dia 4 de novembro a gente tinha 500 usuários. Minha meta era fechar o ano com mil. Como eu mencionei antes, hoje estamos com 6k.\n\nO que mais trouxe gente desde então foi vídeo curto no Instagram. Eu faço umas historinhas animadas sobre situações que todo mundo que joga já passou, tipo aquele grupo da call que foi sumindo com os anos, todos roteirizados na mão por mim mesmo, já que a IA é muuuito ruim de storytelling.\nOs dois primeiros vídeos fizeram 43 mil e 27 mil views, praticamente não mudou nada nos cadastros. A história começou a mudar apartir do terceiro, que passou de 600 mil visualizações. A conta por si só no Instagram já acumula 10 milhões de visualizações em 1 mês, e eu me dedico sempre pra melhorar ainda mais a régua do conteúdo que vai pra lá.\n\nAprendi na marra que visualizações não significa usuário. Meu vídeo que mais bombou fez 2,2 milhões de views em um dia, e mesmo assim os meus cadastros diários foram de 125 pra 292. Aquele terceiro teve bem menos view, mas os cadastros saíram de 29 pra 661 em 24 horas.\nAcho que foi porque nele eu explico o site no meio da história, falando que pra filme existe o Letterboxd, pra jogo existe a Já Zerei. No de 2 milhões o site só aparece bem no final. Ainda não testei isso direito, então levem como palpite.\n\nTambém ajudou muito nichar de vez pro público brasileiro ao invés de deixar aberto para todos.\nNo começo eu queria um Letterboxd de jogos mais geral, abordando qualquer nacionalidade. Quando foquei no Brasil, comecei a conversar com vários devs indies daqui que ajudaram a apoiar o projeto. Fizemos até uma premiação de melhor jogo brasileiro do ano, com cerca de mil pessoas votando. O troféu tá na última foto.\n\nAh, e uma dica que eu dou pra quem sofre com custo de servidor é tentar o programa de startups do Google. Fui aprovado essa semana com 2 mil dólares em créditos, o que da um alivio ABSURDO visto que era um gasto altissimo e chato de sustentar sozinho.\n\nPra quem já teve um crescimento rápido assim, o que vocês fizeram pras pessoas continuarem usando depois? Prometo responder todo mundo.\n\njazerei.com (https://jazerei.com/)",
+   "removed": false,
+   "name": "Já Zerei"
   }
  }
 }
